@@ -9,6 +9,11 @@
     "android": {
       "package": "com.engineer.mode",
       "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f7a8892-5e5f-4d09-8af7-cabf86e82daa"
+      }
     }
   }
 }
