@@ -1,20 +1,36 @@
 {
   "expo": {
-    "name": "قائمة المهندس الشاملة",
+    "name": "engineer-mode",
     "slug": "engineer-mode",
-    "owner": "almuradsofts-team",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "dark",
-    "backgroundColor": "#0f172a",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
     "android": {
       "package": "com.engineer.mode",
-      "versionCode": 1
-    },
-    "extra": {
-      "eas": {
-        "projectId": "88c19a1a-141b-4abd-9bc1-1103d1b38be3"
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF"
       }
-    }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-splash-screen"
+    ]
   }
 }
