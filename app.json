@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "قائمة المهندس الشاملة",
+    "slug": "engineer-mode",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f172a",
+    "android": {
+      "package": "com.engineer.mode",
+      "versionCode": 1
+    }
+  }
+}
