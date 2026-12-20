@@ -2,6 +2,7 @@
   "expo": {
     "name": "قائمة المهندس الشاملة",
     "slug": "engineer-mode",
+    "owner": "almuradsofts-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
